@@ -1,0 +1,43 @@
+{
+  "test_acc": 95.81,
+  "num_errors": 419,
+  "per_class_acc": {
+    "airplane": 96.7,
+    "automobile": 98.1,
+    "bird": 94.6,
+    "cat": 90.4,
+    "deer": 95.8,
+    "dog": 92.9,
+    "frog": 97.2,
+    "horse": 97.0,
+    "ship": 97.7,
+    "truck": 97.7
+  },
+  "top_confusions": [
+    {
+      "count": 63,
+      "true": "cat",
+      "predicted": "dog"
+    },
+    {
+      "count": 45,
+      "true": "dog",
+      "predicted": "cat"
+    },
+    {
+      "count": 16,
+      "true": "truck",
+      "predicted": "automobile"
+    },
+    {
+      "count": 15,
+      "true": "airplane",
+      "predicted": "ship"
+    },
+    {
+      "count": 14,
+      "true": "bird",
+      "predicted": "deer"
+    }
+  ]
+}

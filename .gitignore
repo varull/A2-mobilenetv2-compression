@@ -1,0 +1,16 @@
+# dataset (downloaded automatically)
+data/
+
+checkpoints/
+checkpoints_v2/*.pth
+*.pth
+
+# wandb local logs
+wandb/
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
+

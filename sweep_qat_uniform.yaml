@@ -1,0 +1,37 @@
+program: test.py
+method: grid
+project: mobilenetv2-cifar10
+metric:
+  name: top1_acc
+  goal: maximize
+parameters:
+  ckpt:
+    value: ./checkpoints_v2/final.pth
+  data_dir:
+    value: ./data
+  mixed_precision:
+    value: 0
+  w_bits:
+    values: [4, 3, 2]
+  a_bits:
+    value: 8
+  qat_epochs:
+    value: 8
+  qat_lr:
+    value: 0.005
+  grad_clip:
+    value: 5.0
+  kd_alpha:
+    value: 0.7
+  kd_temp:
+    value: 4.0
+  w_clip:
+    value: mse
+  per_channel:
+    value: 1
+  scale_bits:
+    value: 16
+  a_calib:
+    value: percentile
+  keep_first_last_8bit:
+    value: 1
